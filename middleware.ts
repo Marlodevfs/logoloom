@@ -57,6 +57,6 @@ export const config = {
      * - api/ (API routes)
      * - sitemap.xml, robots.txt
      */
-    '/((?!api|_next/static|_next/image|fonts|favicon.ico|icon.svg|apple-icon.png|apple-touch-icon.png|sitemap.xml|robots.txt).*)',
+    '/((?!api|_next/static|_next/image|fonts|favicon.ico|icon.svg|apple-icon.png|apple-touch-icon.png|sitemap.xml|robots.txt|llms.txt).*)',
   ],
 };
